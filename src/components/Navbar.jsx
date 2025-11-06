@@ -7,7 +7,7 @@ const Navbar = () => {
       <nav className='w-full py-5 '>
         <ul className='flex justify-center items-center gap-5'>
             <li><Link to="/">Home</Link></li>
-            <li><Link to="/about">About</Link></li>
+            <li><Link to="/layoutTwo">About</Link></li>
             <li><Link to="/contact">Contact</Link></li>
         </ul>
       </nav>
